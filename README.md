@@ -1,3 +1,15 @@
+## 🚀 Quick Start & Local Setup
+
+### Prerequisites
+- Node.js (v18+)
+- npm
+
+### Installation & Run Steps
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/deepak6299/Career-Navigator.git](https://github.com/deepak6299/Career-Navigator.git)
+   cd Career-Navigator
+
 # AI Career Navigator
 
 **SDG 4 – Quality Education | SDG 8 – Decent Work & Economic Growth**
